@@ -80,7 +80,7 @@ public class MainActivity extends AppCompatActivity {
                 edNota2.setText("");
                 edFaltas.setText("");
                 tvMedia.setText("_____");
-                tvSituacao.setText("_______");
+                tvSituacao.setText("________");
             }
         });
 
